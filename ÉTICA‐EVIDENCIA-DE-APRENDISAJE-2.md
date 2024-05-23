@@ -1,0 +1,3 @@
+Resolución
+
+1-
