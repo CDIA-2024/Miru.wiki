@@ -25,14 +25,14 @@ El grupo está conformado por 6 socios en cual están divididas las mismas respo
   - **No Competencia:** Limitaciones a los empleados y socios para no participar en negocios competidores durante y después de su vinculación con la empresa.
   - **Propiedad Intelectual:** Asegurar que todos los desarrollos y códigos generados en la empresa son propiedad de la misma.
   - **Causales de Terminación:** Establecer las condiciones bajo las cuales se puede dar por terminado el contrato.
-  -**Ingreso y Salida de Socios:**
+  - **Ingreso y Salida de Socios:**
   - Ingreso de nuevos socios: Cómo y bajo qué condiciones se pueden aceptar nuevos socios en la empresa.
   - derecho a separarse: El derecho de los socios a dejar la sociedad bajo ciertas condiciones y cómo hacerlo.
   - obligación de vender: Situaciones en las que los socios pueden ser forzados a vender sus acciones (por ejemplo, si hay un cambio en el control de la empresa o si no cumplen con sus obligaciones).
   - **Modificación del contrato:**
   - Proceso de modificación: Cómo se pueden cambiar los términos del contrato de socios y qué mayoría se necesita para hacerlo.
   - Notificación: La obligación de informar a todos los socios sobre las propuestas de cambio y las condiciones para aprobarlas.
-  - **Resolución de Conflictos**
+  - **Resolución de Conflictos:**
   - Mediación y Arbitraje: Cómo resolver disputas mediante mediación o arbitraje, incluyendo quién se encargará del arbitraje y dónde se llevará a cabo.
   - Jurisdicción y Competencia: Decidir qué tribunales tienen la autoridad para resolver conflictos que no se puedan solucionar con mediación o arbitraje.
 
