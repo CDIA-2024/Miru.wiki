@@ -48,16 +48,16 @@ Tomando en cuenta la **Ley 7642/87** que estipula que todos los profesionales qu
 
 Según la **Ley 7642/87**, en caso de que un integrante del grupo no realice el trámite de matriculación, podría enfrentarse a las siguientes sanciones:
 
-- **Ejercicio Ilegal de la Profesión:**
-  - El ejercicio de una profesión sin la correspondiente matriculación se considera ilegal. La persona que se encuentre en esta situación estará sujeta a sanciones legales.
+**Ejercicio Ilegal de la Profesión:**
+El ejercicio de una profesión sin la correspondiente matriculación se considera ilegal. La persona que se encuentre en esta situación estará sujeta a sanciones legales.
 - **Multas:**
-  - Se pueden imponer multas económicas a los profesionales que ejerzan sin estar matriculados. La cuantía de estas multas está determinada por la gravedad de la infracción y por la normativa específica del Consejo Profesional de Ciencias Informáticas (CPCI).
+Se pueden imponer multas económicas a los profesionales que ejerzan sin estar matriculados. La cuantía de estas multas está determinada por la gravedad de la infracción y por la normativa específica del Consejo Profesional de Ciencias Informáticas (CPCI).
 - **Suspensión de Actividades:**
-  - En casos graves, se puede ordenar la suspensión inmediata de las actividades profesionales del infractor hasta que regularice su situación matricular.
+En casos graves, se puede ordenar la suspensión inmediata de las actividades profesionales del infractor hasta que regularice su situación matricular.
 - **Acciones Legales:**
-  - El CPCI tiene la autoridad para iniciar acciones legales contra aquellos que ejerzan sin la debida matriculación, lo que puede derivar en sanciones penales y administrativas.
+El CPCI tiene la autoridad para iniciar acciones legales contra aquellos que ejerzan sin la debida matriculación, lo que puede derivar en sanciones penales y administrativas.
 - **Inhabilitación Profesional:**
-  - En situaciones extremas, se puede inhabilitar al profesional para ejercer durante un período determinado o de manera definitiva.
+En situaciones extremas, se puede inhabilitar al profesional para ejercer durante un período determinado o de manera definitiva.
 
 ## 4. Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían accionar los demás.
 
