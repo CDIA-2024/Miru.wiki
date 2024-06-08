@@ -14,6 +14,39 @@ La empresa comenzara las acciones legales pertinentes basándose en:
 -	Fraude informático: Incluye actividades fraudulentas realizadas mediante tecnologías informáticas.
 Las acciones que recaerán sobre el acusado puede ir desde multas, pena de prisión  y otras medidas , dependiendo de la gravedad y leyes de los países.
 
+5 - DESCRIBIR CÓMO SE DEBE IMPLEMENTAR SEGURIDAD SEGÚN LA LEY DE PROTECCIÓN DE DATOS PERSONALES.
+
+Para cumplimentar con los requisitos que la ley 25326 de protección de datos personales, en su artículo 9° exige, MIRU SRL implementa una política integral de protección de datos basada en las personas, los procesos y la tecnología. Debido a la rápida modificación del medio, esta política es revisada y actualizada periódicamente a fin de mantener la seguridad al orden del día. 
+
+Algunas consideraciones tenidas en cuenta para la protección de los datos personales de las personas son:
+-	En la sección “términos y condiciones de uso“ se pedirá al usuario su consentimiento sobre los datos personales recopilados (basado en el 
+        principio de minimización), se informará qué datos se recopilan, los métodos para hacerlo y el uso que se dará a los mismos.
+-	Se limitará la solicitud/uso de datos sensibles al único caso en que de ello dependa el correcto funcionamiento del sistema.
+-	En todo momento el usuario dispondrá del acceso a los datos recopilados y la posibilidad de verificarlos o actualizarlos.
+-	Al dar de baja su cuenta, la plataforma asegura la eliminación de los datos de usuario.
+-	Se registran todas las bases de datos pertenecientes al sistema.
+-	Se implementa la encriptación del contenido de las bases de datos, siguiendo los estándares actuales.
+-	Se definen la menor cantidad de usuarios sobre las bases de datos, así como sus permisos de lectura, edición y eliminación sobre las tablas y sus 
+        datos.
+-	Se implementa auditoría continua de la actividad en la base de datos.
+-	El diseño de la plataforma es modular, sumado al desarrollo basado en el mínimo privilegio, se minimiza el impacto general en el sistema ante una 
+        brecha en uno de sus módulos.
+-	Desarrollo pensado para ser mantenido (solución continua de bugs).
+-	Se asegura la integridad de datos mediante la validación en el frontend y en el backend, sumado a la encriptación de las conexiones entre la 
+        plataforma y los usuarios, con estándares vigentes. 
+-	Se implementa sistema de múltiple factor de autenticación para verificar la autenticidad de los datos de acceso de usuario.
+-	Implementación de sistemas IPS e IDS a fin de detectar e interceptar los posibles ataques contra la seguridad de la plataforma y sus componentes.
+-	Verificación diaria de parcheos de seguridad para los sistemas operativos y equipos de seguridad de la plataforma.
+-	Implementación de medidas de seguridad física en la plataforma, como bloqueo de puertos usb de los equipos, a fin de evitar el robo de 
+        información.
+-	Se tendrá en cuenta la seguridad tanto en el equipo de trabajo como del lado del usuario (endpoints), validando datos de conexión, versiones y/o 
+        actualizaciones de los sistemas operativos, etc).
+-	Se realizarán periódicamente pruebas de intrusión y auditorías de seguridad sobre el código y la plataforma a fin de detectar y mitigar 
+        vulnerabilidades.
+-	La empresa posee un plan de contingencia ante una brecha de seguridad que ponga en riesgo los datos personales de los usuarios.
+-	Se implementan acciones de concientización y capacitación continua en términos de seguridad informática para el personal.
+
+
 6- SI UN USUARIO DENUNCIA A LA EMPRESA POR DIVULGACIÓN DE SUS DATOS PERSONALES, A QUE LEGISLACIÓN RECURRIÓ EL MISMO Y COMO SE PUEDEN RESPALDAR JURÍDICAMENTE.
 
 Si un usuario denuncia a la empresa por divulgación de sus datos personales, se estaría refiriendo a la Ley Nº 25.326, conocida como Ley de Protección de Datos Personales (LPDP).
