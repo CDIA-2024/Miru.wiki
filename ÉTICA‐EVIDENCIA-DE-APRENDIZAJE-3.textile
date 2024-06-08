@@ -22,6 +22,12 @@ La empresa comenzara las acciones legales pertinentes basándose en:
 -	Fraude informático: Incluye actividades fraudulentas realizadas mediante tecnologías informáticas.
 Las acciones que recaerán sobre el acusado puede ir desde multas, pena de prisión  y otras medidas , dependiendo de la gravedad y leyes de los países.
 
+4 - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
+Cuando se trata de adulteración de la Base de Datos a Nivel Internacional. Miru está respaldada por:
+Convenio de Budapest sobre Ciberdelincuencia: Este tratado internacional armoniza las leyes de los países miembros respecto a los delitos informáticos y promueve la cooperación internacional. Argentina ha firmado este convenio, permitiendo a Miru colaborar con otros países en la investigación y persecución de delitos informáticos transnacionales.
+Reglamento General de Protección de Datos: Si Miru maneja datos de ciudadanos europeos, el GDPR de la Unión Europea puede ser aplicable. Este reglamento establece normas estrictas sobre la protección de datos personales y obliga a la empresa a tomar medidas en caso de violaciones de datos.
+Acuerdos Bilaterales de Cooperación en Seguridad Cibernética: Argentina ha firmado varios acuerdos bilaterales con otros países para cooperar en la lucha contra los delitos cibernéticos. Estos acuerdos facilitan el intercambio de información y la asistencia mutua en la investigación de incidentes de seguridad cibernética que afecten a empresas argentinas a nivel internacional.
+
 5 - DESCRIBIR CÓMO SE DEBE IMPLEMENTAR SEGURIDAD SEGÚN LA LEY DE PROTECCIÓN DE DATOS PERSONALES.
 
 Para cumplimentar con los requisitos que la ley 25326 de protección de datos personales, en su artículo 9° exige, MIRU SRL implementa una política integral de protección de datos basada en las personas, los procesos y la tecnología. Debido a la rápida modificación del medio, esta política es revisada y actualizada periódicamente a fin de mantener la seguridad al orden del día. 
