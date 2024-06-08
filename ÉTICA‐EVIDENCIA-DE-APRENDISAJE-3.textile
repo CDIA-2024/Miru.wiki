@@ -14,6 +14,17 @@ La empresa comenzara las acciones legales pertinentes basándose en:
 -	Fraude informático: Incluye actividades fraudulentas realizadas mediante tecnologías informáticas.
 Las acciones que recaerán sobre el acusado puede ir desde multas, pena de prisión  y otras medidas , dependiendo de la gravedad y leyes de los países.
 
+6- SI UN USUARIO DENUNCIA A LA EMPRESA POR DIVULGACIÓN DE SUS DATOS PERSONALES, A QUE LEGISLACIÓN RECURRIÓ EL MISMO Y COMO SE PUEDEN RESPALDAR JURÍDICAMENTE.
+
+Si un usuario denuncia a la empresa por divulgación de sus datos personales, se estaría refiriendo a la Ley Nº 25.326, conocida como Ley de Protección de Datos Personales (LPDP).
+Para respaldar jurídicamente la denuncia, la empresa debe:
+-       Demostrar cumplimiento con la LPDP: La empresa debe asegurarse de que está cumpliendo con los principios y disposiciones establecidos en la ley en lo que respecta al tratamiento de datos personales. Esto incluye obtener el consentimiento adecuado de los usuarios antes de divulgar sus datos personales y garantizar medidas de seguridad adecuadas para proteger esos datos.
+-       Recopilar evidencia de cumplimiento: La empresa debe recopilar y mantener registros que demuestren que está cumpliendo con la LPDP. Esto puede incluir registros de consentimiento de los usuarios, políticas de privacidad actualizadas, auditorías de seguridad de datos, entre otros.
+-       Responder adecuadamente a la denuncia: Es importante que la empresa responda de manera adecuada y oportuna a la denuncia del usuario. Esto puede implicar investigar la denuncia internamente, tomar medidas correctivas si es necesario y comunicarse con el usuario para abordar sus preocupaciones.
+-       Colaborar con la autoridad competente: Si la denuncia se presenta ante la Agencia de Acceso a la Información Pública (AAIP) u otra autoridad competente, la empresa debe colaborar plenamente con la investigación y proporcionar la información solicitada para demostrar su cumplimiento con la LPDP.
+
+Miru debe demostrar que cumple con la LPDP y tomar medidas apropiadas para abordar las preocupaciones del usuario y colaborar con cualquier investigación oficial.
+
 
 ----
 
