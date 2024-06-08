@@ -1,3 +1,11 @@
+1. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
+Para que el programa sea parte del Registro Nacional de software debemos seguir los pasos que indica la Ley 11.723. Estos pasos son:
+* En primer lugar, identificar claramente el programa de computación, incluyendo el código fuente y objeto.
+* Recopilar los elementos y documentos requeridos para el depósito, que usualmente incluyen una copia del código fuente, documentación técnica, y cualquier otro material necesario para identificar y reproducir el programa. Esto está indicado en el artículo 57.
+* Realizar el depósito de los elementos y documentos del software en el Registro Nacional de Propiedad Intelectual dentro de los tres meses siguientes a su aparición. Si el software no ha sido publicado en una edición de lujo o limitada a cien ejemplares, se debe depositar un ejemplar (artículo 57).
+* Presentar el programa en el Registro Nacional de Propiedades Intelectuales para su inscripción, junto con los ejemplares o copias respectivas. Al hacerlo, se obtendrá un recibo provisorio que identifica la obra y constata su inscripción (artículo 58). Luego de realizar esto, el Registro Nacional de Propiedades Intelectuales publicará diariamente en el Boletín Oficial la nómina de las obras presentadas para inscripción, con detalles como el título, autor, editor, clase a la que pertenece, y demás datos (artículo 59).
+* Si en un mes desde la publicación en el Boletín Oficial no hay oposición dentro de este plazo, el RNPI inscribirá la obra y otorgará a los autores el título de propiedad definitivo si lo solicitan (artículo 59).
+
 
 
 3- SI OTRO INTEGRANTE DEL GRUPO REUTILIZA EL CÓDIGO PARA FINES PERSONALES A NIVEL INTERNACIONAL, DESCRIBIR QUE INSTRUMENTO LEGAL , DESCRIBIR QUE INSTRUMENTO LEGAL RESPALDA A LA EMPRESA.
