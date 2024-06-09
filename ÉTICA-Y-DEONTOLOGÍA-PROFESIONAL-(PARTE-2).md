@@ -1,4 +1,4 @@
-1. Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
+## Enumerar los pasos para que el programa sea parte del Registro Nacional de software.
 Para que el programa sea parte del Registro Nacional de software debemos seguir los pasos que indica la Ley 11.723. Estos pasos son:
 * En primer lugar, identificar claramente el programa de computación, incluyendo el código fuente y objeto.
 * Recopilar los elementos y documentos requeridos para el depósito, que usualmente incluyen una copia del código fuente, documentación técnica, y cualquier otro material necesario para identificar y reproducir el programa. Esto está indicado en el artículo 57.
@@ -6,10 +6,12 @@ Para que el programa sea parte del Registro Nacional de software debemos seguir 
 * Presentar el programa en el Registro Nacional de Propiedades Intelectuales para su inscripción, junto con los ejemplares o copias respectivas. Al hacerlo, se obtendrá un recibo provisorio que identifica la obra y constata su inscripción (artículo 58). Luego de realizar esto, el Registro Nacional de Propiedades Intelectuales publicará diariamente en el Boletín Oficial la nómina de las obras presentadas para inscripción, con detalles como el título, autor, editor, clase a la que pertenece, y demás datos (artículo 59).
 * Si en un mes desde la publicación en el Boletín Oficial no hay oposición dentro de este plazo, el RNPI inscribirá la obra y otorgará a los autores el título de propiedad definitivo si lo solicitan (artículo 59).
 
+## Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar al software
+La Ley de Propiedad Intelectual otorga al autor de la obra y a las personas física/jurídicas cuyos dependientes contratados para elaborar un programa lo hagan en el ejercicio de sus funciones (art. 4) la titularidad de los derechos de propiedad intelectual, por lo tanto, poseen la facultad de reproducir, distribuir, modificar y explotar comercialmente el software. Para proteger estos derechos, la Ley de Propiedad Intelectual establece la pena del art. 172 del Código Penal para aquellos que defrauden los derechos anteriormente mencionados. 
+Además, en el art. 9 quienes hayan recibido del autor o de sus derechohabientes una licencia del software para usarlo, puede reproducir una sola copia de salvaguardia que será utilizado exclusivamente si el original se pierde o inutiliza, de esta manera, la ley también regula y limita el destino de estas copias.
+En su artículo 79 faculta a los jueces a aplicar medidas preventivas para evitar que las obras se sigan replicando y distribuyendo ilegalmente, protegiendo eficazmente los derechos amparados por la ley.
 
-
-3- SI OTRO INTEGRANTE DEL GRUPO REUTILIZA EL CÓDIGO PARA FINES PERSONALES A NIVEL INTERNACIONAL, DESCRIBIR QUE INSTRUMENTO LEGAL , DESCRIBIR QUE INSTRUMENTO LEGAL RESPALDA A LA EMPRESA.
-
+## Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir que instrumento legal respalda a la empresa
 En el caso de que un miembro del equipo de nuestra empresa MIRU, utilice el código que se ha elaborado para este proyecto para fines personales a nivel internacional y obteniendo de estos beneficios, tanto económicos como profesionales. La empresa cuenta con varios instrumentos legales que pueden respaldar nuestra empresa.
 Ante todo, la empresa en el momento de contratar al integrante, elaboro un contrato de   trabajo y propiedad intelectual, en el cual se estableció la propiedad de los códigos y datos obtenidos en la elaboración de los diferentes proyectos. Por lo que la empresa tiene pleno derechos sobre las patentes de los activos elaborados por el empleado durante su periodo de empleo.  En el contrato se estableció una Cláusula de Confidencialidad, en la que se prohíbe al empleado utilizar o divulgar información confidencial o de propiedad intelectual de la empresa para fines personales o de beneficio propio.
 Apoyándose así en la ley de propiedad intelectual, quien, por difundir los activos de la empresa, sin autorización por escrito de la misma elaborara la denuncia pertinente ante el REGISTRO NACIONAL DE PROPIEDAD INTENLECTUAL.
@@ -22,13 +24,13 @@ La empresa comenzara las acciones legales pertinentes basándose en:
 -	Fraude informático: Incluye actividades fraudulentas realizadas mediante tecnologías informáticas.
 Las acciones que recaerán sobre el acusado puede ir desde multas, pena de prisión  y otras medidas , dependiendo de la gravedad y leyes de los países.
 
-4 - Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
+## Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a la empresa.
 Cuando se trata de adulteración de la Base de Datos a Nivel Internacional. Miru está respaldada por:
 Convenio de Budapest sobre Ciberdelincuencia: Este tratado internacional armoniza las leyes de los países miembros respecto a los delitos informáticos y promueve la cooperación internacional. Argentina ha firmado este convenio, permitiendo a Miru colaborar con otros países en la investigación y persecución de delitos informáticos transnacionales.
 Reglamento General de Protección de Datos: Si Miru maneja datos de ciudadanos europeos, el GDPR de la Unión Europea puede ser aplicable. Este reglamento establece normas estrictas sobre la protección de datos personales y obliga a la empresa a tomar medidas en caso de violaciones de datos.
 Acuerdos Bilaterales de Cooperación en Seguridad Cibernética: Argentina ha firmado varios acuerdos bilaterales con otros países para cooperar en la lucha contra los delitos cibernéticos. Estos acuerdos facilitan el intercambio de información y la asistencia mutua en la investigación de incidentes de seguridad cibernética que afecten a empresas argentinas a nivel internacional.
 
-5 - DESCRIBIR CÓMO SE DEBE IMPLEMENTAR SEGURIDAD SEGÚN LA LEY DE PROTECCIÓN DE DATOS PERSONALES.
+## Describir cómo se debe implementar seguridad según la ley de protección de datos personales.
 
 Para cumplimentar con los requisitos que la ley 25326 de protección de datos personales, en su artículo 9° exige, MIRU SRL implementa una política integral de protección de datos basada en las personas, los procesos y la tecnología. Debido a la rápida modificación del medio, esta política es revisada y actualizada periódicamente a fin de mantener la seguridad al orden del día. 
 
@@ -61,23 +63,14 @@ Algunas consideraciones tenidas en cuenta para la protección de los datos perso
 -	Se implementan acciones de concientización y capacitación continua en términos de seguridad informática para el personal.
 
 
-6- SI UN USUARIO DENUNCIA A LA EMPRESA POR DIVULGACIÓN DE SUS DATOS PERSONALES, A QUE LEGISLACIÓN RECURRIÓ EL MISMO Y COMO SE PUEDEN RESPALDAR JURÍDICAMENTE.
+## Si un usuario denuncia a la empresa por divulgación de sus datos personales, a que legislación recurrió el mismo y como se pueden respaldar jurídicamente.
 
 Si un usuario denuncia a la empresa por divulgación de sus datos personales, se estaría refiriendo a la Ley Nº 25.326, conocida como Ley de Protección de Datos Personales (LPDP).
 Para respaldar jurídicamente la denuncia, la empresa debe:
--       Demostrar cumplimiento con la LPDP: La empresa debe asegurarse de que está cumpliendo con los principios y disposiciones establecidos en la ley en lo que respecta al tratamiento de datos personales. Esto incluye obtener el consentimiento adecuado de los usuarios antes de divulgar sus datos personales y garantizar medidas de seguridad adecuadas para proteger esos datos.
--       Recopilar evidencia de cumplimiento: La empresa debe recopilar y mantener registros que demuestren que está cumpliendo con la LPDP. Esto puede incluir registros de consentimiento de los usuarios, políticas de privacidad actualizadas, auditorías de seguridad de datos, entre otros.
--       Responder adecuadamente a la denuncia: Es importante que la empresa responda de manera adecuada y oportuna a la denuncia del usuario. Esto puede implicar investigar la denuncia internamente, tomar medidas correctivas si es necesario y comunicarse con el usuario para abordar sus preocupaciones.
--       Colaborar con la autoridad competente: Si la denuncia se presenta ante la Agencia de Acceso a la Información Pública (AAIP) u otra autoridad competente, la empresa debe colaborar plenamente con la investigación y proporcionar la información solicitada para demostrar su cumplimiento con la LPDP.
+* Demostrar cumplimiento con la LPDP: La empresa debe asegurarse de que está cumpliendo con los principios y disposiciones establecidos en la ley en lo que respecta al tratamiento de datos personales. Esto incluye obtener el consentimiento adecuado de los usuarios antes de divulgar sus datos personales y garantizar medidas de seguridad adecuadas para proteger esos datos.
+* Recopilar evidencia de cumplimiento: La empresa debe recopilar y mantener registros que demuestren que está cumpliendo con la LPDP. Esto puede incluir registros de consentimiento de los usuarios, políticas de privacidad actualizadas, auditorías de seguridad de datos, entre otros.
+* Responder adecuadamente a la denuncia: Es importante que la empresa responda de manera adecuada y oportuna a la denuncia del usuario. Esto puede implicar investigar la denuncia internamente, tomar medidas correctivas si es necesario y comunicarse con el usuario para abordar sus preocupaciones.
+* Colaborar con la autoridad competente: Si la denuncia se presenta ante la Agencia de Acceso a la Información Pública (AAIP) u otra autoridad competente, la empresa debe colaborar plenamente con la investigación y proporcionar la información solicitada para demostrar su cumplimiento con la LPDP.
 
 Miru debe demostrar que cumple con la LPDP y tomar medidas apropiadas para abordar las preocupaciones del usuario y colaborar con cualquier investigación oficial.
-
-
-----
-
-
-
-
-
-----
 
