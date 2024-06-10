@@ -36,15 +36,19 @@ El sistema solo acepta un conjunto fijo de credenciales, el usuario tiene un má
 -   Opción del menú (número entero).
 
 **Proceso**
+
 Inicio de Sesión:
+
 1.  Solicitar al usuario que ingrese su nombre de usuario.
 2.  Solicitar al usuario que ingrese su contraseña.
 3.  Verificar si las credenciales son correctas:
    - Si son correctas, permitir el acceso al menú principal.
    - Si son incorrectas, incrementar el contador de intentos y mostrar un mensaje de error.
    - Repetir el proceso hasta que el usuario ingrese correctamente las credenciales o se agoten los tres intentos.
- 4.  Si se alcanzan los tres intentos fallidos, bloquear al usuario y mostrar un mensaje correspondiente.
-Menú Principal:    
+4.  Si se alcanzan los tres intentos fallidos, bloquear al usuario y mostrar un mensaje correspondiente.
+
+Menú Principal:
+
 1.  Presentar un menú con varias opciones.
 2.  Leer la opción seleccionada por el usuario.
 3.  Ejecutar la acción correspondiente a la opción seleccionada:
